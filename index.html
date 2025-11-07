@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg bg-dark navbar-dark py-3">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <i class="fa-solid fa-cloud text-primary fs-3 me-2"></i> Weather
+            </a>
+            <div class="collapse navbar-collapse">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">News</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Live cameras</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Photos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <section class="hero position-relative">
+        <div class="container position-relative py-5">
+            <div class="searchBox d-flex justify-content-center">
+                <div class="search-container position-relative w-50">
+                    <input type="text" id="searchInput" class="form-control pe-5" placeholder="Find your location...">
+                    <button id="findBtn" class="btn btn-primary position-absolute end-0 top-50 translate-middle-y me-1 px-3">
+                    Find
+                </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="weather">
+        <div class="container">
+            <div class="row g-3" id="weatherRow">
+
+            </div>
+        </div>
+    </section>
+    <footer class="bg-dark text-white py-4">
+        <div class="container text-center">
+            <div class="subscribe-box d-flex justify-content-center mb-3 position-relative w-50 mx-auto">
+                <input type="text" class="form-control" placeholder="Enter your email to subscribe">
+                <button class="btn btn-primary position-absolute end-0 top-50 translate-middle-y me-1 px-3">
+                Subscribe
+            </button>
+            </div>
+            <p class="m-0">Copyright © 2025 Company name. Designed by Themezy.</p>
+        </div>
+    </footer>
+
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

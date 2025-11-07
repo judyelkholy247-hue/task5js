@@ -1,0 +1,131 @@
+body {
+    background-color: #1e1e2f;
+    color: white;
+    font-family: "Poppins", sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    border: 1px solid #180bd3;
+    background-color: rgb(51, 51, 51);
+    color: #180bd3 !important;
+    border-radius: 10px;
+}
+
+.search-container {
+    position: relative;
+}
+
+.search-container {
+    position: relative;
+}
+
+.search-container input {
+    border-radius: 50px;
+    padding-right: 90px;
+    background-color: #3d3e46;
+    border: 1px solid gray;
+}
+
+.search-container button {
+    border-radius: 50px;
+    height: 38px;
+}
+
+.search-container input:focus {
+    background-color: #3d3e46;
+    color: white;
+    border-color: #0d6efd;
+    box-shadow: 0 0 5px rgba(13, 110, 253, 0.5);
+}
+
+.hero {
+    background-image: url('../img/background.png');
+    background-size: cover;
+    background-position: center;
+    height: 60vh;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.searchBox {
+    position: relative;
+    z-index: 2;
+}
+
+.weather {
+    margin-top: -80px;
+    position: relative;
+    z-index: 5;
+    text-align: center;
+    padding: 60px 0;
+}
+
+.weather .container {
+    background-color: #27293d;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+    padding: 40px;
+}
+
+input.form-control,
+textarea.form-control {
+    background-color: #3d3e46;
+    color: #201f1f;
+    border: 1px solid gray;
+    padding: 10px 15px;
+}
+
+input:focus,
+textarea:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 5px rgba(13, 110, 253, 0.5);
+    outline: none;
+}
+
+.subscribe-box {
+    position: relative;
+}
+
+.subscribe-box input {
+    border-radius: 50px;
+    padding-right: 120px;
+    ;
+}
+
+.subscribe-box button {
+    border-radius: 50px;
+    height: 38px;
+}
+
+.subscribe-box input:focus {
+    background-color: #3d3e46;
+    color: white;
+    border-color: #0d6efd;
+    box-shadow: 0 0 5px rgba(13, 110, 253, 0.5);
+}
+
+footer {
+    margin-top: auto;
+    padding: 40px 0;
+    text-align: center;
+}
+
+footer input {
+    border: none;
+    border-radius: 30px;
+    padding: 8px 15px;
+}
+
+footer input::placeholder {
+    color: #aaa;
+}
+
+footer p {
+    margin-top: 15px;
+}
